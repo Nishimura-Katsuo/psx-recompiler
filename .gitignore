@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+local/
+out/
+.psx-recompiler-*/
+
+# Disc images, executable payloads, and generated C
+*.[bB][iI][nN]
+*.[cC][uU][eE]
+*.[iI][sS][oO]
+*.[iI][mM][gG]
+*.[cC][hH][dD]
+*.[eE][xX][eE]
+*.[pP][eE][xX]
+recomp_*.c
+recomp_decls.h
+recomp_files.cmake

@@ -1,0 +1,1 @@
+include examples/make_smoke_exe.py examples/smoke_host.c
